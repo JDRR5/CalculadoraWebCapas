@@ -1,0 +1,148 @@
+﻿/* General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor de la calculadora */
+.calculadora {
+    background-color: #ffffffdd;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+    /* Inputs */
+    .calculadora input[type="text"] {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+/* Botones */
+.btn {
+    background: linear-gradient(135deg, #6C63FF, #8A78FF);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px 4px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 45%;
+    max-width: 140px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+    .btn:hover {
+        background: linear-gradient(135deg, #5751d1, #6c5ce7);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+
+/* Resultado */
+#lblResultado {
+    display: block;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* GridView - Historial elegante */
+#gvHistorial {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+    #gvHistorial th {
+        background: linear-gradient(135deg, #6C63FF, #8A78FF);
+        color: #fff;
+        padding: 10px;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    #gvHistorial td {
+        background-color: #f9f9f9;
+        padding: 10px;
+        text-align: center;
+        transition: background 0.3s;
+    }
+
+    /* Efecto hover sobre filas */
+    #gvHistorial tr:hover td {
+        background-color: #e1e1ff;
+    }
+
+    /* Bordes redondeados en la primera y última fila */
+    #gvHistorial tr:first-child th:first-child {
+        border-top-left-radius: 10px;
+    }
+
+    #gvHistorial tr:first-child th:last-child {
+        border-top-right-radius: 10px;
+    }
+
+    #gvHistorial tr:last-child td:first-child {
+        border-bottom-left-radius: 10px;
+    }
+
+    #gvHistorial tr:last-child td:last-child {
+        border-bottom-right-radius: 10px;
+    }
+
+/* Responsive para móviles */
+@media (max-width: 480px) {
+    #gvHistorial th, #gvHistorial td {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .calculadora {
+        padding: 20px;
+    }
+
+        .calculadora input[type="text"] {
+            width: 100%;
+            margin: 8px 0;
+        }
+
+    .btn {
+        width: 48%;
+        margin: 6px 1%;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #lblResultado {
+        font-size: 18px;
+    }
+
+    #gvHistorial th, #gvHistorial td {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
